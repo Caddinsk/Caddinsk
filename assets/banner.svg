@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="55%" stop-color="#090A0E"/>
+      <stop offset="100%" stop-color="#061018"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="82%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pdots" width="38" height="38" patternUnits="userSpaceOnUse">
+      <rect x="8" y="8" width="1.7" height="1.7" fill="#1C1C24"/>
+      <rect x="27" y="24" width="1.7" height="1.7" fill="#16161C"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#pbg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#pdots)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#pglow)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#22222C" stroke-width="1.5"/>
+
+  <!-- Animated twinkling pixels -->
+  <rect x="872" y="58" width="3" height="3" fill="#00D4FF">
+    <animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="986" y="128" width="2.5" height="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.06;0.75;0.06" dur="3.5s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1084" y="84" width="3" height="3" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.08;0.8;0.08" dur="2.9s" begin="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="930" y="218" width="3" height="3" fill="#00D4FF">
+    <animate attributeName="opacity" values="0.08;0.85;0.08" dur="3.2s" begin="0.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1116" y="214" width="2.5" height="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.05;0.7;0.05" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="764" y="232" width="2.5" height="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.05;0.6;0.05" dur="3.7s" begin="0.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Minimal left geometric monogram -->
+  <g transform="translate(76, 86)">
+    <rect width="126" height="126" rx="28" fill="#0D0E14" stroke="#2B3442" stroke-width="2"/>
+    <text x="63" y="84" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="62" font-weight="800">C</text>
+    <circle cx="94" cy="92" r="7" fill="#00D4FF"/>
+  </g>
+
+  <!-- Editorial Headline -->
+  <text x="236" y="138" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Caddinsk.</text>
+  <text x="238" y="176" fill="#9A9AA8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="400">Full-Stack Developer &amp; Tech Builder — Web, Desktop &amp; Automation.</text>
+
+  <!-- Subtle Role Pills -->
+  <g transform="translate(238, 202)">
+    <rect x="0" y="0" width="124" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="62" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Full-Stack Web</text>
+
+    <rect x="136" y="0" width="144" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="208" y="20" text-anchor="middle" fill="#00D4FF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Windows / C# WPF</text>
+
+    <rect x="292" y="0" width="118" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="351" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Automation</text>
+
+    <rect x="422" y="0" width="96" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="470" y="20" text-anchor="middle" fill="#9A9AA8" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Brazil 🇧🇷</text>
+  </g>
+</svg>
