@@ -20,7 +20,6 @@
   <rect width="1200" height="300" rx="18" fill="url(#pglow)"/>
   <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#22222C" stroke-width="1.5"/>
 
-  <!-- Animated twinkling pixels -->
   <rect x="872" y="58" width="3" height="3" fill="#00D4FF">
     <animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.6s" repeatCount="indefinite"/>
   </rect>
@@ -36,33 +35,30 @@
   <rect x="1116" y="214" width="2.5" height="2.5" fill="#FFFFFF">
     <animate attributeName="opacity" values="0.05;0.7;0.05" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
   </rect>
-  <rect x="764" y="232" width="2.5" height="2.5" fill="#FFFFFF">
-    <animate attributeName="opacity" values="0.05;0.6;0.05" dur="3.7s" begin="0.2s" repeatCount="indefinite"/>
-  </rect>
 
-  <!-- Minimal left geometric monogram -->
   <g transform="translate(76, 86)">
     <rect width="126" height="126" rx="28" fill="#0D0E14" stroke="#2B3442" stroke-width="2"/>
     <text x="63" y="84" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="62" font-weight="800">C</text>
     <circle cx="94" cy="92" r="7" fill="#00D4FF"/>
   </g>
 
-  <!-- Editorial Headline -->
   <text x="236" y="138" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Caddinsk.</text>
-  <text x="238" y="176" fill="#9A9AA8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="400">Full-Stack Developer &amp; Tech Builder — Web, Desktop &amp; Automation.</text>
+  <text x="238" y="176" fill="#9A9AA8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="400">Backend, Scripting &amp; Tools Developer — Go, Python, PHP &amp; Lua.</text>
 
-  <!-- Subtle Role Pills -->
   <g transform="translate(238, 202)">
-    <rect x="0" y="0" width="124" height="30" rx="15" fill="#111117" stroke="#282834"/>
-    <text x="62" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Full-Stack Web</text>
+    <rect x="0" y="0" width="74" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="37" y="20" text-anchor="middle" fill="#00D4FF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Go</text>
 
-    <rect x="136" y="0" width="144" height="30" rx="15" fill="#111117" stroke="#282834"/>
-    <text x="208" y="20" text-anchor="middle" fill="#00D4FF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Windows / C# WPF</text>
+    <rect x="86" y="0" width="92" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="132" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Python</text>
 
-    <rect x="292" y="0" width="118" height="30" rx="15" fill="#111117" stroke="#282834"/>
-    <text x="351" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Automation</text>
+    <rect x="190" y="0" width="76" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="228" y="20" text-anchor="middle" fill="#E4E4EC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">PHP</text>
 
-    <rect x="422" y="0" width="96" height="30" rx="15" fill="#111117" stroke="#282834"/>
-    <text x="470" y="20" text-anchor="middle" fill="#9A9AA8" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Brazil 🇧🇷</text>
+    <rect x="278" y="0" width="76" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="316" y="20" text-anchor="middle" fill="#00D4FF" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Lua</text>
+
+    <rect x="366" y="0" width="114" height="30" rx="15" fill="#111117" stroke="#282834"/>
+    <text x="423" y="20" text-anchor="middle" fill="#9A9AA8" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Brazil 🇧🇷</text>
   </g>
 </svg>
