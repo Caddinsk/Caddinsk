@@ -92,13 +92,12 @@
 
 ### Core Stack.
 
-<p>
-  <img alt="Go" src="https://img.shields.io/badge/Go-0D0D12?style=for-the-badge&logo=go&logoColor=00D4FF" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-0D0D12?style=for-the-badge&logo=python&logoColor=FFFFFF" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-0D0D12?style=for-the-badge&logo=php&logoColor=00D4FF" />
-  <img alt="Lua" src="https://img.shields.io/badge/Lua-0D0D12?style=for-the-badge&logo=lua&logoColor=FFFFFF" />
-  <img alt="MCP & Agents" src="https://img.shields.io/badge/MCP%20%2F%20LLM%20Agents-0D0D12?style=for-the-badge&logo=openai&logoColor=2DD4BF" />
-  <img alt="C# WPF" src="https://img.shields.io/badge/C%23%20%2F%20WPF-0D0D12?style=for-the-badge&logo=dotnet&logoColor=FFFFFF" />
-  <img alt="SQLite FTS5" src="https://img.shields.io/badge/SQLite%20FTS5-0D0D12?style=for-the-badge&logo=sqlite&logoColor=00D4FF" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-0D0D12?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" />
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Core Stack Matrix" />
+</p>
+
+<br/>
+
+<p align="center">
+  <sub>Open-source under MIT · Crafted for speed, clarity &amp; zero bloat.</sub>
 </p>
