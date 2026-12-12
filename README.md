@@ -14,6 +14,42 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Caddinsk/ai-dev-skills"><strong>ai-dev-skills</strong></a> &nbsp;
+      <img alt="Skills" src="https://img.shields.io/badge/10%20Skills-0D0D12?style=flat-square&color=00D4FF" />
+      <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Caddinsk/ai-dev-skills/ci.yml?style=flat-square&label=CI&labelColor=0D0D12" />
+      <br/><br/>
+      Production-tested modular <strong>Agent Skills (SKILL.md)</strong> &amp; 1-command universal CLI installer for Claude Code, Antigravity, Cursor, Codex &amp; Windsurf.<br/>
+      <sub><em>Coleção de 10 Skills profissionais para agentes de IA com instalador universal sem dependências.</em></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Caddinsk/local-rag-studio"><strong>local-rag-studio</strong></a> &nbsp;
+      <img alt="Python" src="https://img.shields.io/badge/Python-0D0D12?style=flat-square&logo=python&logoColor=00D4FF" />
+      <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Caddinsk/local-rag-studio/ci.yml?style=flat-square&label=CI&labelColor=0D0D12" />
+      <br/><br/>
+      1-command zero-dependency Hybrid RAG Studio (<strong>SQLite FTS5 BM25 + TF-IDF Cosine RRF</strong>), Search Debugger, line citations &amp; OpenAI <code>/v1/chat/completions</code> API.<br/>
+      <sub><em>Estúdio RAG Híbrido 100% local (0 pip installs) com UI Noir, Search Debugger e citações clicáveis.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Caddinsk/prompt-eval"><strong>prompt-eval</strong></a> &nbsp;
+      <img alt="Go" src="https://img.shields.io/badge/Go-0D0D12?style=flat-square&logo=go&logoColor=00D4FF" />
+      <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Caddinsk/prompt-eval/ci.yml?style=flat-square&label=CI&labelColor=0D0D12" />
+      <br/><br/>
+      Zero-dependency Go CLI for LLM prompt regression testing, concurrent multi-model benchmarking, Noir HTML reports &amp; CI quality gates.<br/>
+      <sub><em>CI/CD e benchmark concorrente de prompts/modelos (OpenAI, Gemini, OpenRouter e Ollama) com relatório HTML Noir.</em></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Caddinsk/mcp-sqlite-memory"><strong>mcp-sqlite-memory</strong></a> &nbsp;
+      <img alt="Python" src="https://img.shields.io/badge/Python-0D0D12?style=flat-square&logo=python&logoColor=00D4FF" />
+      <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Caddinsk/mcp-sqlite-memory/ci.yml?style=flat-square&label=CI&labelColor=0D0D12" />
+      <br/><br/>
+      Zero-dependency <strong>Model Context Protocol (MCP)</strong> server giving AI agents persistent cross-session memory via <strong>SQLite FTS5 (BM25)</strong>.<br/>
+      <sub><em>Servidor MCP com zero dependências para memória persistente de agentes (Claude Desktop, Cursor, Antigravity).</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Caddinsk/ctxpack"><strong>ctxpack</strong></a> &nbsp;
       <img alt="Go" src="https://img.shields.io/badge/Go-0D0D12?style=flat-square&logo=go&logoColor=00D4FF" />
       <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Caddinsk/ctxpack/ci.yml?style=flat-square&label=CI&labelColor=0D0D12" />
