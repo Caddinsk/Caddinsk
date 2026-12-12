@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070A"/>
+      <stop offset="100%" stop-color="#0B0C11"/>
+    </linearGradient>
+    <pattern id="cdots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect x="6" y="6" width="1.5" height="1.5" fill="#181820"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="176" rx="16" fill="url(#cbg)"/>
+  <rect width="1200" height="176" rx="16" fill="url(#cdots)"/>
+  <rect x="1" y="1" width="1198" height="174" rx="15" fill="none" stroke="#1F1F28" stroke-width="1.5"/>
+
+  <!-- Column 1 -->
+  <g transform="translate(26, 24)">
+    <rect width="270" height="128" rx="12" fill="#0D0D12" stroke="#1F1F28"/>
+    <circle cx="22" cy="28" r="4.5" fill="#00D4FF"/>
+    <text x="36" y="32" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700">AI &amp; Agent Tooling</text>
+    <text x="20" y="62" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">MCP servers, LLM context</text>
+    <text x="20" y="82" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">packing, hybrid RAG &amp; edge</text>
+    <text x="20" y="102" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">prompt guardrails.</text>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(318, 24)">
+    <rect width="270" height="128" rx="12" fill="#0D0D12" stroke="#1F1F28"/>
+    <circle cx="22" cy="28" r="4.5" fill="#2DD4BF"/>
+    <text x="36" y="32" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700">Zero-Bloat Engineering</text>
+    <text x="20" y="62" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">Standard-library first CLIs,</text>
+    <text x="20" y="82" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">single binaries &amp; fast native</text>
+    <text x="20" y="102" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">desktop utilities.</text>
+  </g>
+
+  <!-- Column 3 -->
+  <g transform="translate(610, 24)">
+    <rect width="270" height="128" rx="12" fill="#0D0D12" stroke="#1F1F28"/>
+    <circle cx="22" cy="28" r="4.5" fill="#FFFFFF"/>
+    <text x="36" y="32" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700">Backend &amp; Automation</text>
+    <text x="20" y="62" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">Concurrent Go services, PHP 8</text>
+    <text x="20" y="82" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">APIs, Python workflows &amp;</text>
+    <text x="20" y="102" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">LuaJIT edge scripting.</text>
+  </g>
+
+  <!-- Column 4 -->
+  <g transform="translate(902, 24)">
+    <rect width="272" height="128" rx="12" fill="#0D0D12" stroke="#1F1F28"/>
+    <circle cx="22" cy="28" r="4.5" fill="#00D4FF"/>
+    <text x="36" y="32" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="700">Tested &amp; Reproducible</text>
+    <text x="20" y="62" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">Automated GitHub Actions CI,</text>
+    <text x="20" y="82" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">clean unit tests &amp; portable</text>
+    <text x="20" y="102" fill="#8C8C9A" font-family="'Segoe UI', sans-serif" font-size="13">MIT open-source releases.</text>
+  </g>
+</svg>
