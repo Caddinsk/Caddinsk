@@ -82,11 +82,11 @@
       <a href="https://github.com/Caddinsk/WinCenter"><strong>WinCenter</strong></a> &nbsp;
       <img alt="C#" src="https://img.shields.io/badge/C%23%20WPF-0D0D12?style=flat-square&logo=dotnet&logoColor=2DD4BF" />
       <a href="https://github.com/Caddinsk/WinCenter/releases/latest">
-        <img alt="Release v1.0.0" src="https://img.shields.io/badge/release-v1.0.0-00D4FF?style=flat-square&labelColor=0D0D12" />
+        <img alt="Release v1.2.0" src="https://img.shields.io/badge/release-v1.2.0-00D4FF?style=flat-square&labelColor=0D0D12" />
       </a>
       <br/><br/>
-      Native Windows 10/11 Noir control center (~342 KB): Low-Power Download Mode with SSD-aware auto-shutdown, Startup Manager &amp; live TCP audit.<br/>
-      <sub><em>Painel nativo ultraleve para Windows com Modo Download Econômico, Inicialização e Auditoria de Rede.</em></sub>
+      Native Windows 10/11 Noir control center (~408 KB): Max Performance Mode (Ping/Jitter, Focus Mode, Auto-Boost), Anti-Hibernation Download Mode, Startup Manager &amp; Reverse-DNS TCP audit.<br/>
+      <sub><em>Painel nativo ultraleve para Windows com Modo Desempenho Máximo, Modo Download Anti-Hibernação, DNS Reverso e Limpeza Inteligente.</em></sub>
     </td>
   </tr>
 </table>
